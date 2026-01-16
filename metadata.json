@@ -1,0 +1,7 @@
+{
+  "name": "Copy of LevelUp: Confidence RPG",
+  "description": "A gamified self-improvement app to build confidence and success through daily quests, error analysis, and achievement tracking.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
